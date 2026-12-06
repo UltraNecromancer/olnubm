@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+numpy>=1.26
+pandas>=2.0
+# optional, only for --plot
+matplotlib>=3.8
+# optional, only to run the tests
+pytest>=8.0
